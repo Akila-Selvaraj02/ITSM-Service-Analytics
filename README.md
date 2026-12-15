@@ -78,37 +78,37 @@ The interactive Power BI report consists of six pages with navigation buttons, d
 
 Provides a consolidated view of incident volume, operational performance, incident trends and key service management metrics.
 
-![Executive Overview](./Screenshots/01_Executive_Overview.png)
+![Executive Overview](ITSM-Incident-Analytics/Screenshots/01_Executive_Overview.png)
 
 ### 2. SLA Performance
 
 Evaluates response and resolution SLA compliance, breach patterns and performance against the defined project SLA target of 90%.
 
-![SLA Performance](Screenshots/02_SLA_Performance.png)
+![SLA Performance](ITSM-Incident-Analytics/Screenshots/02_SLA_Performance.png)
 
 ### 3. Backlog & Aging
 
 Analyzes unresolved incidents, overdue backlog, aging buckets, high-priority incidents and an overdue incident watchlist.
 
-![Backlog and Aging](Screenshots/03_Backlog_Aging.png)
+![Backlog and Aging](ITSM-Incident-Analytics/Screenshots/03_Backlog_Aging.png)
 
 ### 4. Application & Root Cause Analysis
 
 Identifies high-volume applications, frequently recorded root causes and repeat issue groups using Pareto analysis, a decomposition tree and an application performance matrix.
 
-![Application and Root Cause Analysis](Screenshots/04_Application_Root_Cause.png)
+![Application and Root Cause Analysis](ITSM-Incident-Analytics/Screenshots/04_Application_Root_Cause.png)
 
 ### 5. Support Team Performance
 
 Evaluates assignment group workload, backlog distribution, SLA compliance and mean time to resolve.
 
-![Support Team Performance](Screenshots/05_Support_Team_Performance.png)
+![Support Team Performance](ITSM-Incident-Analytics/Screenshots/05_Support_Team_Performance.png)
 
 ### 6. Incident Details
 
 Provides ticket-level investigation capabilities through searchable incident identifiers, dynamic filters and a detailed incident table.
 
-![Incident Details](Screenshots/06_Incident_Details.png)
+![Incident Details](ITSM-Incident-Analytics/Screenshots/06_Incident_Details.png)
 
 ## Key Business Insights
 
